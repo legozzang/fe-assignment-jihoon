@@ -1,0 +1,20 @@
+/* 
+선택자 {
+    속성(property) : 값(value);  선언(declaration) 속성과 값을 합친부분 
+} 
+
+규칙(rule) 선택자와 선언부의 조합  
+*/
+* {
+    color: black;
+}
+
+h1 {
+    color: brown;
+}
+
+/* 
+inline vs block 
+inline-block 
+
+*/
